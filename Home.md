@@ -7,9 +7,8 @@ This repository contains the ROS 2 package for integrating Calian Smart GNSS Ant
 - [Introduction](#introduction)
 - [Features](#features)
 - [Requirements](#requirements)
-- [Parameters](#parameters)
 - [Nodes](#nodes)
-- [Operating Modes](#operating-modes)
+- [Parameters](#parameters)
 - [PointPerfect Setup](#pointperfect-setup)
 - [Installation](#installation)
 - [Usage](#usage)
@@ -57,6 +56,7 @@ The RTCM Remote Message Handler node is responsible for providing RTCM messages 
 The GPS Visualizer node visualizes the location data of the Calian GNSS Smart antenna published in the **gps** topic onto the map.
 ### :six: Unique Id Finder
 The Unique Id Finder node extracts the unique id of the antenna from the SEC-UNIQID Ubx message. It assumes the antennas have the default baudrate (230400).
+
 # Parameters
 
 ### :one: Log parameters
@@ -108,7 +108,7 @@ Path: `src/calian_gnss_ros2/params/ntrip.yaml`
 11. **`ca_cert`:**
 	- If the NTRIP caster uses self signed certs, or you need to use a different CA chain, this option can be used to specify a CA file
 
-## PointPerfect Setup
+# PointPerfect Setup
 
 To achieve centimeter-level accuracy in real-time, PPP-RTK corrections are essential. These corrections can be obtained through the Pointperfect subscription service, accessible at **`https://www.u-blox.com/en/product/pointperfect`**. Follow the steps below to acquire and configure the necessary files:
 - Visit the website to subscribe to the Pointperfect service.
@@ -218,18 +218,18 @@ To view active topics use command
 ros2 topic list
 ```
 
-## :handshake: Contributing
+# Contributing
 
 Contributions to Calian ROS2 are welcome! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request on GitHub.
 
-## :phone: Purchase Call
+# Purchase Call
 
 For inquiries or to purchase our Calian's Antenna, please contact us at [Calian](gnss.sales@Calian.com). We are excited to assist you and provide further information about our offerings.
 
-## :sparkles: Reference
+# Reference
 
 For more information about the Calian ROS2 driver please refer to [GitHub](https://github.com/Calian-gnss/calian-gnss-ros2-drivers/)
 
-## :page_with_curl: License
+# License
 
 This project is licensed under the terms of the [MIT License](https://github.com/Calian-gnss/calian-gnss-ros2-drivers/blob/main/LICENSE)
